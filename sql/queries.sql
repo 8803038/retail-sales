@@ -22,8 +22,8 @@ WITH monthly_orders AS (
     GROUP BY Invoice
     )
 SELECT Year, Month,
-ROUND(AVG(total_sales), 2) AS month_average_revenue,
-ROUND(AVG(AVG(total_sales)) OVER(ORDER BY Year, Month ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS months_3_average_revenue
+ROUND(AVG(total_sales), 2) AS month_average_check,
+ROUND(AVG(AVG(total_sales)) OVER(ORDER BY Year, Month ROWS BETWEEN 2 PRECEDING AND CURRENT ROW), 2) AS months_3_average_check
 FROM monthly_orders
 GROUP BY Year, Month
 ORDER BY Year, Month;

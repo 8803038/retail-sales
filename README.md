@@ -9,7 +9,8 @@ Analysis of an online store's sales data from 2009 to 2011. A comprehensive anal
 ## Источник Данных / Data Source
 
 Online Retail II (UCI Machine Learning Repository), период: 01.12.2009 – 09.12.2011
-period: 01.12.2009 – 09.12.2011
+
+Online Retail II (UCI Machine Learning Repository), period: 01.12.2009 – 09.12.2011
 
 ## Data Quality
 
@@ -25,7 +26,7 @@ Full report - in [data_quality_report.md](reports/data_quality_report.md).
 
 1. Большая часть выручки по дням недели приходится на четверг (20.48 %), наименьшая - на субботу (0.05 %), вероятно, в этот день магазин был почти закрыт.
 2. Самый прибыльный сезон - последний квартал года (окт-дек). 
-3. Самый большой средний чек в году приходится на декабрь (в обоих годах, средняя чек > 735), наименьший - в феврале и мае 2010 года (< 330).
+3. Самый большой средний чек в году приходится на декабрь (в обоих годах, средняя чек выше 735), наименьший - в феврале и мае 2010 года (ниже 330).
 
 **География**
 
@@ -38,14 +39,14 @@ Full report - in [data_quality_report.md](reports/data_quality_report.md).
 
 **Клиенты**
 
-7. Зарегистрированные клиенты (5942) сделали 36 975 заказов, гости — 8 355 (без отменённых заказов и списаний).
+7. Зарегистрированные клиенты (5881) сделали 36 975 заказов, гости — 8 355 (без отменённых заказов и списаний).
 8. Средний чек зарегистрированного клиента выше: 479.88 против 385.17 у гостя (на 24.6 %).
 
 **Sales and Seasonality**
 
 1. The largest share of revenue by day of the week occurs on Thursday (20.48%), while the smallest share is on Saturday (0.05%)—likely because the store was mostly closed on that day.
 2. The most profitable season is the final quarter of the year (October–December).
-3. The highest average transaction value (average ticket size) occurs in December (in both years, the average ticket exceeds 735), while the lowest occurs in February and April 2010 (below 330).
+3. The highest average transaction value (average ticket size) occurs in December (in both years, the average ticket exceeds 735), while the lowest occurs in February and May 2010 (below 330).
 
 **Geography**
 
@@ -54,16 +55,16 @@ Full report - in [data_quality_report.md](reports/data_quality_report.md).
 
 **Losses**
 
-6. The ratio of cancelled sales to total sales is 7.29%, and the ratio of written-off debts to total sales is 0.7%, totaling 7.99%. Net revenue stands at 19,287,250.57 (92.01% of total sales).
+6. The ratio of cancelled sales to total sales is 7.28%, and the ratio of written-off debts to total sales is 0.7%, totaling 7.98%. Net revenue stands at 19,287,250.57 (92.02% of total sales).
 
 **Customers**
 
-7. Registered customers (5,942) placed 36,975 orders, while guests placed 8,355 (excluding cancelled orders and write-offs).
-8. The average ticket size for a registered customer is higher: 479.88 versus 385.17 for a guest (a 24.6% higher).
+7. Registered customers (5,881) placed 36,975 orders, while guests placed 8,355 (excluding cancelled orders and write-offs).
+8. The average ticket size for a registered customer is higher: 479.88 versus 385.17 for a guest (24.6% higher).
 
 ## Структура репозитория / Repository Structure
 
-'''
+```
 .
 ├── data
 │   ├── processed
@@ -84,7 +85,7 @@ Full report - in [data_quality_report.md](reports/data_quality_report.md).
 │   └── setup_env.sh
 └── sql
     └── queries.sql
-'''
+```
 
 ## Как запустить / How to Launch
 
